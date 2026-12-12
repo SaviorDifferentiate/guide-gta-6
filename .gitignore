@@ -1,0 +1,8 @@
+# zqft-38e3f8
+*.log
+.DS_Store
+*.exe
+__pycache__/
+tmp/
+bin/
+# j3my-8808
