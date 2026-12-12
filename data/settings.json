@@ -1,0 +1,15 @@
+{
+  "build": "zqft-38e3f8",
+  "stack": [
+    "bash",
+    "go",
+    "python"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 205,
+  "rev": "4ga8-93f7"
+}
